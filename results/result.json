@@ -1,0 +1,17 @@
+{
+ "name": "rob4_hamster",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.4392,
+ "chance": 0.8008,
+ "first10_loss": 0.7683,
+ "last10_loss": 0.17536,
+ "gpu_h": 0.053,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-31 10:52",
+ "notes": "HAMSTER (Li et al. 2025): a high-level model predicts a coarse 2D path with gripper changes, a low-level policy follows it. Workshop: the path is the integrated planar action, not image coordinates; open loop, normalised actions; with the images of other frames 0.9678 (information); 16.9 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 3.2 GiB; seed 777"
+}
